@@ -2,10 +2,10 @@
 
 
 
-## Plan for sprint2 
-## Project approach  - Agile approach
-## Project technologies - Technology stack
-### Project Technology - stack rationale
+# Plan for sprint2 
+# Project approach  - Agile approach
+# Project technologies - Technology stack
+## Project Technology - stack rationale
 
 # Additional team rules
 ## Sprint planning
