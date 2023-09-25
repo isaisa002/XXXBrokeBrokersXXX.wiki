@@ -5,11 +5,10 @@
 
 
 
-##Plan for sprint #1
-
-## Project approach and   technologies - Agile approach
-## Project approach and   technologies - Technology stack
-## Project approach and   technologies - Technology stack rationale
+## Plan for sprint2 
+## Project approach  - Agile approach
+## Project technologies - Technology stack
+### Project Technology - stack rationale
 
 
 
