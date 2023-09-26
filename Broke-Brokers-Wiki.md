@@ -11,7 +11,7 @@
 2. Prioritize tasks with big estimated effort
 3. Inform team about updates on tasks
 ## Progress
-1. Conduct daily an update on progress and task completion using member backlog doc
+1. Conduct daily update on progress and task completion
 ## Backlog Refinement
 1. Decide in team which user story will be done in sprint
 
@@ -20,6 +20,6 @@
 ## Code review
 1. Enforce a code review process ensuring code quality and consistency
 2. Prioritize short and simple code by avoiding repetition
-## P
+
 
 
