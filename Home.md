@@ -14,7 +14,7 @@
 * Use github to :
   * Commit all documents relevant to the project (user stories, project backlog..)
   * Commit all documents used synchronize team and track progress using scrum methodology. 
-## Sprint #2
+## PLAN FOR Sprint #2
 * ENDS : October 27th 2023
 * Duration: 4 Weeks
 
