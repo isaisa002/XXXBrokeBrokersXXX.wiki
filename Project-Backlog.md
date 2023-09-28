@@ -9,7 +9,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <body link="#0563C1" vlink="#954F72">
 
 ***
-## Sprint 1
+## Sprint #1
 
 TASK ID | TASK NAME | SPRINT # | SPRINT WEEK | DEPENDENCY | START | FINISH | STORY | PRIORITY | STATUS | STORY POINTS
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
