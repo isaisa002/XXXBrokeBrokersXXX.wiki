@@ -43,8 +43,7 @@ Oct 27th 2023 | END OF SPRINT |   |  
  
 
 <h4>Story points/ estimated effort rationale </h4>
-estimated effort depends on if some coding is necessary and if research is   necessary. 
-
+<p>estimated effort depends on if some coding is necessary and if research is   necessary.</p> 
 * 1 story point = no coding necessary 
 * 2 story points = no coding necessary but research needs to be made
 * 3 story points = no coding necessary but research needs to be made and takes a long   time to write 
