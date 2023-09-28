@@ -28,15 +28,15 @@ Week 1 | Mockup is done | 1 | none
   | user story #5 for additional feature is written | 2 | none
   | sprint #2 backlog is completed | 3 | get the sprint#2 requirements from product owner
   | sprint #2 task breakdown is completed | 3 | get the sprint#2 requirements from product owner
-Week 2 | Feature 1 is implanted | 5 | From sprint backlog that are based on user stories
+Week 2 | Feature 1 is implemented | 5 | From sprint backlog that are based on user stories
   | databases are liked to frontend | 5 | Databases done and available
-  | refractoring of website frame | 4 | Frame and navigation  completed
+  | refactoring of website frame | 4 | Frame and navigation  completed
   | testing of integration of feature 1 | 3  | Feature 1 added
-Week 3 | Feature 2 is implanted | 5 | From sprint backlog that are based on user stories
+Week 3 | Feature 2 is implemented| 5 | From sprint backlog that are based on user stories
   | testing of integration of feature 2 | 3 | Feature 2 added
   | refactoring feature 1 + website frame | 4 | Frame, navigation and feature 1 completed
   | Design is added | 3 | Branding and mockup
-Week 4 | Addiditional feature is added from user story #5 | 5 | From sprint backlog that are based on user storie #5
+Week 4 | Additional feature is added from user story #5 | 5 | From sprint backlog that are based on user storie #5
   | Refactoring with features 1 -2 and the html-css frame | 4 | Frame, navigation and feature 1  +   2 completed
   | Testing of features | 3 | Feature 3 added
 Oct 27th 2023 | END OF SPRINT |   |  
