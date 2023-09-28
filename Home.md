@@ -60,7 +60,7 @@ Oct 27th 2023 | END OF SPRINT |   |  
 * Duration: 2 Weeks
 ## Sprint #4
 * ENDS : November 26th 2023
-* Duration: 1 Week
+* Duration: 2 Week
 # Project technologies - Technology stack
 ## Project Technology - stack rationale
 
